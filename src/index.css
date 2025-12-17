@@ -1,0 +1,95 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+.main_container {
+  display: flex;
+
+}
+
+.sidebar {
+  height: 100vh;
+  background: rgb(0, 7, 61);
+}
+
+.top_section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 10px;
+}
+
+.top_section h1.logo {
+  color: #fff;
+  font-size: 30px;
+  line-height: 0;
+}
+
+.top_section .bars svg {
+
+  font-size: 20px;
+}
+
+/* Second Section */
+
+.Searchbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0px;
+
+  padding: 10px;
+
+}
+
+.Searchbar input {
+
+  border: none;
+  margin-left: 0px;
+  border-radius: 5px;
+  background: rgb(238, 238, 238);
+
+}
+
+.Searchbar .search_icon svg {
+  color: #fff;
+}
+
+.link {
+  display: flex;
+  gap: 20px;
+  justify-content: start;
+  color: white;
+  padding: 6px 10px;
+  font-size: 20px;
+  transition: all 0.2s ease-in;
+}
+
+.link:hover {
+  border-right: 6px solid white;
+  transition: 0.2s cubic-bezier(0.6, -0.28, 0.735, 0.045);
+  background: #ece8e813;
+}
+
+.link_txt {
+  white-space: nowrap;
+
+}
+
+.active {
+  border-right: 6px solid white;
+  background: #ece8e813;
+  transition: 0.2s cubic-bezier(0.6, -0.28, 0.735, 0.045)
+}
